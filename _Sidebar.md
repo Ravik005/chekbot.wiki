@@ -1,3 +1,5 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Среда разработки Azure DevOps](Среда-разработки-Azure-DevOps)
+- [Our team](Our-team)
+- [События Января](Предстоящие-события/События-Января)
